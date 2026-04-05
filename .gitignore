@@ -1,0 +1,10 @@
+# Lock files
+.~lock.*
+
+# Claude internal
+.claude/
+
+# Large binary files (keep in OneDrive, not git)
+*.docx
+*.pdf
+*.xlsx
